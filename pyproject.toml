@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backedn = "setuptools.build_meta"
+
+[project]
+name = "rno-ops-mcp-server"
+version = "0.1.0"
+description = "Safe, audited MCP server for synthetic RNO airport operations"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rno-mcp = "rno_ops_mcp_server:main"
+
+[tools.setuptools.packages.find]
+where = ["src"]
